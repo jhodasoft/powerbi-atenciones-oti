@@ -1,0 +1,21 @@
+{
+  "type": "calculated",
+  "name": "Trimestre",
+  "dataType": "string",
+  "isHidden": true,
+  "expression": "\"Qtr \" & [NroTrimestre]",
+  "sortByColumn": "NroTrimestre",
+  "lineageTag": "6a97657d-1b98-4f22-b7d7-42bd844d5ff3",
+  "dataCategory": "Quarters",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "User"
+    },
+    {
+      "name": "TemplateId",
+      "value": "Quarter"
+    }
+  ]
+}

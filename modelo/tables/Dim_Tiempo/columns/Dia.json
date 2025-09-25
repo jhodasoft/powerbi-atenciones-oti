@@ -1,0 +1,16 @@
+{
+  "type": "calculatedTableColumn",
+  "name": "Dia",
+  "dataType": "string",
+  "isNameInferred": true,
+  "isDataTypeInferred": true,
+  "sourceColumn": "[Dia]",
+  "lineageTag": "ef6b46b9-2105-4778-8399-2778f3bf54f9",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

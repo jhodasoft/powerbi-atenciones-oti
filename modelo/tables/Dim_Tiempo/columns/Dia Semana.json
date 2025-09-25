@@ -1,0 +1,17 @@
+{
+  "type": "calculatedTableColumn",
+  "name": "Dia Semana",
+  "dataType": "int64",
+  "isNameInferred": true,
+  "isDataTypeInferred": true,
+  "sourceColumn": "[Dia Semana]",
+  "formatString": "0",
+  "lineageTag": "eee0dd6e-0035-4a15-a57c-83fdb0f2f05c",
+  "summarizeBy": "sum",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

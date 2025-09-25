@@ -1,0 +1,6 @@
+{
+  "name": "Total Atenciones",
+  "expression": "COUNTROWS('Tabla 1')",
+  "formatString": "0",
+  "lineageTag": "be8be261-92b5-4f0e-b3fd-fc0eaea79e95"
+}

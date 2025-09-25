@@ -1,0 +1,28 @@
+{
+  "type": "calculatedTableColumn",
+  "name": "Date",
+  "dataType": "dateTime",
+  "isNameInferred": true,
+  "isDataTypeInferred": true,
+  "sourceColumn": "[Date]",
+  "formatString": "Short Date",
+  "lineageTag": "ff8ff31d-d526-43d2-8826-6c880905e5d4",
+  "summarizeBy": "none",
+  "variations": [
+    {
+      "name": "Variación",
+      "relationship": "84a730ad-fda9-478a-a20d-f40a9c52b02f",
+      "defaultHierarchy": {
+        "table": "LocalDateTable_d7b1a63e-fb80-4bd6-8005-f8a16d136b27",
+        "hierarchy": "Jerarquía de fechas"
+      },
+      "isDefault": true
+    }
+  ],
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

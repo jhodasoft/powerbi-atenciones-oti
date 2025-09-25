@@ -1,0 +1,16 @@
+{
+  "type": "calculatedTableColumn",
+  "name": "Trimestre",
+  "dataType": "string",
+  "isNameInferred": true,
+  "isDataTypeInferred": true,
+  "sourceColumn": "[Trimestre]",
+  "lineageTag": "0e7f292d-5011-4a42-9b50-69acc276702d",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

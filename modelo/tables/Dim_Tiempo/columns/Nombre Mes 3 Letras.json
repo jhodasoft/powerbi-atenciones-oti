@@ -1,0 +1,16 @@
+{
+  "type": "calculatedTableColumn",
+  "name": "Nombre Mes 3 Letras",
+  "dataType": "string",
+  "isNameInferred": true,
+  "isDataTypeInferred": true,
+  "sourceColumn": "[Nombre Mes 3 Letras]",
+  "lineageTag": "73b7c9e0-f468-458d-a3f1-a6a0a618086e",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

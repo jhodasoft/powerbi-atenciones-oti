@@ -1,0 +1,2130 @@
+{
+  "name": "es-ES",
+  "linguisticMetadata": {
+    "content": {
+      "Version": "3.5.0",
+      "Language": "en-US",
+      "Entities": {
+        "tabla_1": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Tabla 1"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "tabla 1": {
+                "State": "Generated"
+              }
+            }
+          ]
+        },
+        "tabla_1.item": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Tabla 1",
+              "ConceptualProperty": "Item"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "item": {
+                "State": "Generated"
+              }
+            },
+            {
+              "product": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.736
+              }
+            },
+            {
+              "element": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.736
+              }
+            },
+            {
+              "entry": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.736
+              }
+            },
+            {
+              "article": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.714
+              }
+            },
+            {
+              "object": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.714
+              }
+            },
+            {
+              "piece": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.714
+              }
+            },
+            {
+              "token": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.714
+              }
+            }
+          ]
+        },
+        "tabla_1.fecha": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Tabla 1",
+              "ConceptualProperty": "Fecha"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "fecha": {
+                "State": "Generated"
+              }
+            },
+            {
+              "date": {
+                "State": "Generated",
+                "Weight": 0.7
+              }
+            }
+          ],
+          "SemanticType": "Time"
+        },
+        "tabla_1.solicitante": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Tabla 1",
+              "ConceptualProperty": "Solicitante"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "solicitante": {
+                "State": "Generated"
+              }
+            }
+          ]
+        },
+        "tabla_1.área_departamento": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Tabla 1",
+              "ConceptualProperty": "Área/Departamento"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "área/departamento": {
+                "State": "Generated"
+              }
+            },
+            {
+              "área": {
+                "State": "Generated",
+                "Weight": 0.97
+              }
+            },
+            {
+              "área departamento": {
+                "State": "Generated",
+                "Weight": 0.97
+              }
+            },
+            {
+              "departamento": {
+                "State": "Generated",
+                "Weight": 0.97
+              }
+            },
+            {
+              "ÁREA / DEPARTAMENTO": {
+                "State": "Suggested",
+                "Source": {
+                  "Type": "External",
+                  "Agent": "PowerBI.VisualColumnRename"
+                },
+                "Weight": 0.9
+              }
+            }
+          ]
+        },
+        "tabla_1.descripción_del_problema": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Tabla 1",
+              "ConceptualProperty": "Descripción del Problema"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "descripción del problema": {
+                "State": "Generated"
+              }
+            }
+          ]
+        },
+        "tabla_1.prioridad": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Tabla 1",
+              "ConceptualProperty": "Prioridad"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "prioridad": {
+                "State": "Generated"
+              }
+            }
+          ]
+        },
+        "tabla_1.estado": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Tabla 1",
+              "ConceptualProperty": "Estado"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "estado": {
+                "State": "Generated"
+              }
+            }
+          ]
+        },
+        "tabla_1.técnico_asignado": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Tabla 1",
+              "ConceptualProperty": "Técnico Asignado"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "técnico asignado": {
+                "State": "Generated"
+              }
+            }
+          ]
+        },
+        "tabla_1.fecha_resuelto": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Tabla 1",
+              "ConceptualProperty": "Fecha Resuelto"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "fecha resuelto": {
+                "State": "Generated"
+              }
+            }
+          ]
+        },
+        "tabla_1.observacione": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Tabla 1",
+              "ConceptualProperty": "Observaciones"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "observacione": {
+                "State": "Generated"
+              }
+            }
+          ]
+        },
+        "measure": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Measure"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "measure": {
+                "State": "Generated"
+              }
+            },
+            {
+              "degree": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.491
+              }
+            },
+            {
+              "quota": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.491
+              }
+            },
+            {
+              "extent": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.491
+              }
+            },
+            {
+              "portion": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.476
+              }
+            },
+            {
+              "ration": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.476
+              }
+            },
+            {
+              "size": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.476
+              }
+            }
+          ]
+        },
+        "measure.total_atenciones": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Measure",
+              "ConceptualProperty": "Total Atenciones"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "total atenciones": {
+                "State": "Generated"
+              }
+            },
+            {
+              "aggregate atencione": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.582
+              }
+            },
+            {
+              "overall atencione": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.582
+              }
+            },
+            {
+              "CANT. ANTECIÓN": {
+                "State": "Suggested",
+                "Source": {
+                  "Type": "External",
+                  "Agent": "PowerBI.VisualColumnRename"
+                },
+                "Weight": 0.9
+              }
+            },
+            {
+              "Cant. Atenciones": {
+                "State": "Suggested",
+                "Source": {
+                  "Type": "External",
+                  "Agent": "PowerBI.VisualColumnRename"
+                },
+                "Weight": 0.9
+              }
+            }
+          ]
+        },
+        "dim_tiempo": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Dim_Tiempo"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "dim tiempo": {
+                "State": "Generated"
+              }
+            },
+            {
+              "Dim_Tiempo": {
+                "Type": "Noun",
+                "State": "Generated",
+                "Weight": 0.99
+              }
+            }
+          ]
+        },
+        "dim_tiempo.date": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Dim_Tiempo",
+              "ConceptualProperty": "Date"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "date": {
+                "State": "Generated"
+              }
+            },
+            {
+              "moment": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.736
+              }
+            },
+            {
+              "period": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.714
+              }
+            },
+            {
+              "FECHA": {
+                "State": "Suggested",
+                "Source": {
+                  "Type": "External",
+                  "Agent": "PowerBI.VisualColumnRename"
+                },
+                "Weight": 0.9
+              }
+            }
+          ],
+          "SemanticType": "Time"
+        },
+        "dim_tiempo.date.jerarquía_de_fecha": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Dim_Tiempo",
+              "VariationSource": "Date",
+              "VariationSet": "Variación",
+              "Hierarchy": "Jerarquía de fechas"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "jerarquía de fecha": {
+                "State": "Generated"
+              }
+            }
+          ]
+        },
+        "dim_tiempo.date.año": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Dim_Tiempo",
+              "VariationSource": "Date",
+              "VariationSet": "Variación",
+              "Hierarchy": "Jerarquía de fechas",
+              "HierarchyLevel": "Año"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "año": {
+                "State": "Generated"
+              }
+            },
+            {
+              "date año": {
+                "State": "Generated"
+              }
+            },
+            {
+              "moment año": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.6
+              }
+            },
+            {
+              "period año": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.582
+              }
+            }
+          ]
+        },
+        "dim_tiempo.date.trimestre": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Dim_Tiempo",
+              "VariationSource": "Date",
+              "VariationSet": "Variación",
+              "Hierarchy": "Jerarquía de fechas",
+              "HierarchyLevel": "Trimestre"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "trimestre": {
+                "State": "Generated"
+              }
+            },
+            {
+              "date trimestre": {
+                "State": "Generated"
+              }
+            },
+            {
+              "moment trimestre": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.6
+              }
+            },
+            {
+              "period trimestre": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.582
+              }
+            }
+          ]
+        },
+        "dim_tiempo.date.me": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Dim_Tiempo",
+              "VariationSource": "Date",
+              "VariationSet": "Variación",
+              "Hierarchy": "Jerarquía de fechas",
+              "HierarchyLevel": "Mes"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "me": {
+                "State": "Generated"
+              }
+            },
+            {
+              "date me": {
+                "State": "Generated"
+              }
+            },
+            {
+              "moment me": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.75
+              }
+            },
+            {
+              "period me": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.727
+              }
+            }
+          ]
+        },
+        "dim_tiempo.date.día": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Dim_Tiempo",
+              "VariationSource": "Date",
+              "VariationSet": "Variación",
+              "Hierarchy": "Jerarquía de fechas",
+              "HierarchyLevel": "Día"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "día": {
+                "State": "Generated"
+              }
+            },
+            {
+              "date día": {
+                "State": "Generated"
+              }
+            },
+            {
+              "moment día": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.6
+              }
+            },
+            {
+              "period día": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.582
+              }
+            }
+          ]
+        },
+        "dim_tiempo.dia_semana": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Dim_Tiempo",
+              "ConceptualProperty": "Dia Semana"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "dia semana": {
+                "State": "Generated"
+              }
+            }
+          ]
+        },
+        "dim_tiempo.dia": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Dim_Tiempo",
+              "ConceptualProperty": "Dia"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "dia": {
+                "State": "Generated"
+              }
+            }
+          ]
+        },
+        "dim_tiempo.nombre_me": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Dim_Tiempo",
+              "ConceptualProperty": "Nombre Mes"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "nombre me": {
+                "State": "Generated"
+              }
+            }
+          ]
+        },
+        "dim_tiempo.nombre_mes_3_letra": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Dim_Tiempo",
+              "ConceptualProperty": "Nombre Mes 3 Letras"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "nombre mes 3 letra": {
+                "State": "Generated"
+              }
+            },
+            {
+              "nombre me 3 letra": {
+                "Type": "Noun",
+                "State": "Generated",
+                "Weight": 0.78
+              }
+            }
+          ]
+        },
+        "dim_tiempo.mes_no_": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Dim_Tiempo",
+              "ConceptualProperty": "Mes No."
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "mes no.": {
+                "State": "Generated"
+              }
+            },
+            {
+              "me no.": {
+                "Type": "Noun",
+                "State": "Generated",
+                "Weight": 0.78
+              }
+            },
+            {
+              "me number .": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.591
+              }
+            }
+          ]
+        },
+        "dim_tiempo.trimestre": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Dim_Tiempo",
+              "ConceptualProperty": "Trimestre"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "trimestre": {
+                "State": "Generated"
+              }
+            }
+          ]
+        },
+        "top_3_area": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Top5_DesProblema"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "top 5 des problema": {
+                "State": "Generated"
+              }
+            },
+            {
+              "Top5_DesProblema": {
+                "Type": "Noun",
+                "State": "Generated",
+                "Weight": 0.99
+              }
+            },
+            {
+              "best 5 des problema": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.599
+              }
+            },
+            {
+              "first 5 des problema": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.599
+              }
+            },
+            {
+              "leading 5 des problema": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.599
+              }
+            },
+            {
+              "maximum 5 des problema": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.599
+              }
+            },
+            {
+              "peak 5 des problema": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.599
+              }
+            },
+            {
+              "upper 5 des problema": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.599
+              }
+            }
+          ]
+        },
+        "top_3_area.total_soporte": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Top5_DesProblema",
+              "ConceptualProperty": "TotalSoportes"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "total soporte": {
+                "State": "Generated"
+              }
+            },
+            {
+              "TotalSoportes": {
+                "Type": "Noun",
+                "State": "Generated",
+                "Weight": 0.99
+              }
+            },
+            {
+              "aggregate soporte": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.582
+              }
+            },
+            {
+              "overall soporte": {
+                "Type": "Noun",
+                "State": "Suggested",
+                "Source": {
+                  "Agent": "Thesaurus"
+                },
+                "Weight": 0.582
+              }
+            }
+          ]
+        },
+        "measure.es_ultima_semana_laboral": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Measure",
+              "ConceptualProperty": "EsUltimaSemanaLaboral"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "es ultima semana laboral": {
+                "State": "Generated"
+              }
+            },
+            {
+              "EsUltimaSemanaLaboral": {
+                "Type": "Noun",
+                "State": "Generated",
+                "Weight": 0.99
+              }
+            }
+          ]
+        },
+        "dim_tiempo.es_ultima_semana_laboral": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Dim_Tiempo",
+              "ConceptualProperty": "EsUltimaSemanaLaboral"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "es ultima semana laboral": {
+                "State": "Generated"
+              }
+            },
+            {
+              "EsUltimaSemanaLaboral": {
+                "Type": "Noun",
+                "State": "Generated",
+                "Weight": 0.99
+              }
+            }
+          ]
+        },
+        "top_3_area.descripción_del_problema": {
+          "Definition": {
+            "Binding": {
+              "ConceptualEntity": "Top5_DesProblema",
+              "ConceptualProperty": "Descripción del Problema"
+            }
+          },
+          "State": "Generated",
+          "Terms": [
+            {
+              "descripción del problema": {
+                "State": "Generated"
+              }
+            }
+          ]
+        }
+      },
+      "Relationships": {
+        "dim_tiempo_date_me_has_dim_tiempo_date_día": {
+          "Binding": {
+            "ConceptualEntity": "Dim_Tiempo"
+          },
+          "State": "Generated",
+          "Roles": {
+            "dim_tiempo.date.me": {
+              "Target": {
+                "Entity": "dim_tiempo.date.me"
+              }
+            },
+            "dim_tiempo.date.día": {
+              "Target": {
+                "Entity": "dim_tiempo.date.día"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo.date.me"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.date.día"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "me_have_días"
+            },
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo.date.día"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.date.me"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "días_have_me"
+            },
+            {
+              "Preposition": {
+                "Subject": {
+                  "Role": "dim_tiempo.date.día"
+                },
+                "Prepositions": [
+                  {
+                    "in": {
+                      "State": "Generated"
+                    }
+                  }
+                ],
+                "Object": {
+                  "Role": "dim_tiempo.date.me"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "días_are_in_me"
+            }
+          ]
+        },
+        "dim_tiempo_date_trimestre_has_dim_tiempo_date_me": {
+          "Binding": {
+            "ConceptualEntity": "Dim_Tiempo"
+          },
+          "State": "Generated",
+          "Roles": {
+            "dim_tiempo.date.trimestre": {
+              "Target": {
+                "Entity": "dim_tiempo.date.trimestre"
+              }
+            },
+            "dim_tiempo.date.me": {
+              "Target": {
+                "Entity": "dim_tiempo.date.me"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo.date.trimestre"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.date.me"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "trimestres_have_me"
+            },
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo.date.me"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.date.trimestre"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "me_have_trimestres"
+            },
+            {
+              "Preposition": {
+                "Subject": {
+                  "Role": "dim_tiempo.date.me"
+                },
+                "Prepositions": [
+                  {
+                    "in": {
+                      "State": "Generated"
+                    }
+                  }
+                ],
+                "Object": {
+                  "Role": "dim_tiempo.date.trimestre"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "me_are_in_trimestres"
+            }
+          ]
+        },
+        "dim_tiempo_date_año_has_dim_tiempo_date_trimestre": {
+          "Binding": {
+            "ConceptualEntity": "Dim_Tiempo"
+          },
+          "State": "Generated",
+          "Roles": {
+            "dim_tiempo.date.año": {
+              "Target": {
+                "Entity": "dim_tiempo.date.año"
+              }
+            },
+            "dim_tiempo.date.trimestre": {
+              "Target": {
+                "Entity": "dim_tiempo.date.trimestre"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo.date.año"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.date.trimestre"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "años_have_trimestres"
+            },
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo.date.trimestre"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.date.año"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "trimestres_have_años"
+            },
+            {
+              "Preposition": {
+                "Subject": {
+                  "Role": "dim_tiempo.date.trimestre"
+                },
+                "Prepositions": [
+                  {
+                    "in": {
+                      "State": "Generated"
+                    }
+                  }
+                ],
+                "Object": {
+                  "Role": "dim_tiempo.date.año"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "trimestres_are_in_años"
+            }
+          ]
+        },
+        "dim_tiempo_date_jerarquía_de_fecha_has_dim_tiempo_date_día": {
+          "Binding": {
+            "ConceptualEntity": "Dim_Tiempo"
+          },
+          "State": "Generated",
+          "Roles": {
+            "dim_tiempo.date.jerarquía_de_fecha": {
+              "Target": {
+                "Entity": "dim_tiempo.date.jerarquía_de_fecha"
+              }
+            },
+            "dim_tiempo.date.día": {
+              "Target": {
+                "Entity": "dim_tiempo.date.día"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo.date.jerarquía_de_fecha"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.date.día"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "jerarquía_de_fechas_have_días"
+            }
+          ]
+        },
+        "dim_tiempo_date_jerarquía_de_fecha_has_dim_tiempo_date_me": {
+          "Binding": {
+            "ConceptualEntity": "Dim_Tiempo"
+          },
+          "State": "Generated",
+          "Roles": {
+            "dim_tiempo.date.jerarquía_de_fecha": {
+              "Target": {
+                "Entity": "dim_tiempo.date.jerarquía_de_fecha"
+              }
+            },
+            "dim_tiempo.date.me": {
+              "Target": {
+                "Entity": "dim_tiempo.date.me"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo.date.jerarquía_de_fecha"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.date.me"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "jerarquía_de_fechas_have_me"
+            }
+          ]
+        },
+        "dim_tiempo_date_jerarquía_de_fecha_has_dim_tiempo_date_trimestre": {
+          "Binding": {
+            "ConceptualEntity": "Dim_Tiempo"
+          },
+          "State": "Generated",
+          "Roles": {
+            "dim_tiempo.date.jerarquía_de_fecha": {
+              "Target": {
+                "Entity": "dim_tiempo.date.jerarquía_de_fecha"
+              }
+            },
+            "dim_tiempo.date.trimestre": {
+              "Target": {
+                "Entity": "dim_tiempo.date.trimestre"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo.date.jerarquía_de_fecha"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.date.trimestre"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "jerarquía_de_fechas_have_trimestres"
+            }
+          ]
+        },
+        "dim_tiempo_date_jerarquía_de_fecha_has_dim_tiempo_date_año": {
+          "Binding": {
+            "ConceptualEntity": "Dim_Tiempo"
+          },
+          "State": "Generated",
+          "Roles": {
+            "dim_tiempo.date.jerarquía_de_fecha": {
+              "Target": {
+                "Entity": "dim_tiempo.date.jerarquía_de_fecha"
+              }
+            },
+            "dim_tiempo.date.año": {
+              "Target": {
+                "Entity": "dim_tiempo.date.año"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo.date.jerarquía_de_fecha"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.date.año"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "jerarquía_de_fechas_have_años"
+            }
+          ]
+        },
+        "dim_tiempo_date_has_jerarquía_de_fecha": {
+          "Binding": {
+            "ConceptualEntity": "Dim_Tiempo"
+          },
+          "State": "Generated",
+          "Roles": {
+            "dim_tiempo.date": {
+              "Target": {
+                "Entity": "dim_tiempo.date"
+              }
+            },
+            "dim_tiempo.date.jerarquía_de_fecha": {
+              "Target": {
+                "Entity": "dim_tiempo.date.jerarquía_de_fecha"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo.date"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.date.jerarquía_de_fecha"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "dates_have_jerarquía_de_fechas"
+            }
+          ]
+        },
+        "tabla_1_has_dim_tiempo": {
+          "Binding": {
+            "ConceptualEntity": "Tabla 1"
+          },
+          "State": "Generated",
+          "Roles": {
+            "tabla_1": {
+              "Target": {
+                "Entity": "tabla_1"
+              }
+            },
+            "dim_tiempo": {
+              "Target": {
+                "Entity": "dim_tiempo"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "tabla_1"
+                },
+                "Object": {
+                  "Role": "dim_tiempo"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "tabla_1_have_dim_tiempos"
+            },
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo"
+                },
+                "Object": {
+                  "Role": "tabla_1"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "dim_tiempos_have_tabla_1"
+            }
+          ]
+        },
+        "top_3_area_has_descripción_del_problema": {
+          "Binding": {
+            "ConceptualEntity": "Top5_DesProblema"
+          },
+          "State": "Generated",
+          "Roles": {
+            "top_3_area": {
+              "Target": {
+                "Entity": "top_3_area"
+              }
+            },
+            "top_3_area.descripción_del_problema": {
+              "Target": {
+                "Entity": "top_3_area.descripción_del_problema"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "top_3_area"
+                },
+                "Object": {
+                  "Role": "top_3_area.descripción_del_problema"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "top_5_des_problemas_have_descripción_del_problemas"
+            }
+          ]
+        },
+        "dim_tiempo_has_es_ultima_semana_laboral": {
+          "Binding": {
+            "ConceptualEntity": "Dim_Tiempo"
+          },
+          "State": "Generated",
+          "Roles": {
+            "dim_tiempo": {
+              "Target": {
+                "Entity": "dim_tiempo"
+              }
+            },
+            "dim_tiempo.es_ultima_semana_laboral": {
+              "Target": {
+                "Entity": "dim_tiempo.es_ultima_semana_laboral"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.es_ultima_semana_laboral"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "dim_tiempos_have_es_ultima_semana_laborals"
+            }
+          ]
+        },
+        "measure_has_es_ultima_semana_laboral": {
+          "Binding": {
+            "ConceptualEntity": "Measure"
+          },
+          "State": "Generated",
+          "Roles": {
+            "measure": {
+              "Target": {
+                "Entity": "measure"
+              }
+            },
+            "measure.es_ultima_semana_laboral": {
+              "Target": {
+                "Entity": "measure.es_ultima_semana_laboral"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "measure"
+                },
+                "Object": {
+                  "Role": "measure.es_ultima_semana_laboral"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "measures_have_es_ultima_semana_laboral"
+            }
+          ]
+        },
+        "top_3_area_has_total_soporte": {
+          "Binding": {
+            "ConceptualEntity": "Top5_DesProblema"
+          },
+          "State": "Generated",
+          "Roles": {
+            "top_3_area": {
+              "Target": {
+                "Entity": "top_3_area"
+              }
+            },
+            "top_3_area.total_soporte": {
+              "Target": {
+                "Entity": "top_3_area.total_soporte"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "top_3_area"
+                },
+                "Object": {
+                  "Role": "top_3_area.total_soporte"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "top_5_des_problemas_have_total_soportes"
+            }
+          ]
+        },
+        "dim_tiempo_has_trimestre": {
+          "Binding": {
+            "ConceptualEntity": "Dim_Tiempo"
+          },
+          "State": "Generated",
+          "Roles": {
+            "dim_tiempo": {
+              "Target": {
+                "Entity": "dim_tiempo"
+              }
+            },
+            "dim_tiempo.trimestre": {
+              "Target": {
+                "Entity": "dim_tiempo.trimestre"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.trimestre"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "dim_tiempos_have_trimestres"
+            }
+          ]
+        },
+        "dim_tiempo_has_mes_no_": {
+          "Binding": {
+            "ConceptualEntity": "Dim_Tiempo"
+          },
+          "State": "Generated",
+          "Roles": {
+            "dim_tiempo": {
+              "Target": {
+                "Entity": "dim_tiempo"
+              }
+            },
+            "dim_tiempo.mes_no_": {
+              "Target": {
+                "Entity": "dim_tiempo.mes_no_"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.mes_no_"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "dim_tiempos_have_mes_no_"
+            }
+          ]
+        },
+        "dim_tiempo_has_nombre_mes_3_letra": {
+          "Binding": {
+            "ConceptualEntity": "Dim_Tiempo"
+          },
+          "State": "Generated",
+          "Roles": {
+            "dim_tiempo": {
+              "Target": {
+                "Entity": "dim_tiempo"
+              }
+            },
+            "dim_tiempo.nombre_mes_3_letra": {
+              "Target": {
+                "Entity": "dim_tiempo.nombre_mes_3_letra"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.nombre_mes_3_letra"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "dim_tiempos_have_nombre_mes_3_letras"
+            }
+          ]
+        },
+        "dim_tiempo_has_nombre_me": {
+          "Binding": {
+            "ConceptualEntity": "Dim_Tiempo"
+          },
+          "State": "Generated",
+          "Roles": {
+            "dim_tiempo": {
+              "Target": {
+                "Entity": "dim_tiempo"
+              }
+            },
+            "dim_tiempo.nombre_me": {
+              "Target": {
+                "Entity": "dim_tiempo.nombre_me"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.nombre_me"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "dim_tiempos_have_nombre_me"
+            }
+          ]
+        },
+        "dim_tiempo_has_dia": {
+          "Binding": {
+            "ConceptualEntity": "Dim_Tiempo"
+          },
+          "State": "Generated",
+          "Roles": {
+            "dim_tiempo": {
+              "Target": {
+                "Entity": "dim_tiempo"
+              }
+            },
+            "dim_tiempo.dia": {
+              "Target": {
+                "Entity": "dim_tiempo.dia"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.dia"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "dim_tiempos_have_dias"
+            }
+          ]
+        },
+        "dim_tiempo_has_dia_semana": {
+          "Binding": {
+            "ConceptualEntity": "Dim_Tiempo"
+          },
+          "State": "Generated",
+          "Roles": {
+            "dim_tiempo": {
+              "Target": {
+                "Entity": "dim_tiempo"
+              }
+            },
+            "dim_tiempo.dia_semana": {
+              "Target": {
+                "Entity": "dim_tiempo.dia_semana"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.dia_semana"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "dim_tiempos_have_dia_semanas"
+            }
+          ]
+        },
+        "dim_tiempo_has_date": {
+          "Binding": {
+            "ConceptualEntity": "Dim_Tiempo"
+          },
+          "State": "Generated",
+          "Roles": {
+            "dim_tiempo": {
+              "Target": {
+                "Entity": "dim_tiempo"
+              }
+            },
+            "dim_tiempo.date": {
+              "Target": {
+                "Entity": "dim_tiempo.date"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "dim_tiempo"
+                },
+                "Object": {
+                  "Role": "dim_tiempo.date"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "dim_tiempos_have_dates"
+            }
+          ]
+        },
+        "tabla_1_has_measure_total_atenciones": {
+          "Binding": {
+            "ConceptualEntity": "Tabla 1"
+          },
+          "State": "Generated",
+          "Roles": {
+            "tabla_1": {
+              "Target": {
+                "Entity": "tabla_1"
+              }
+            },
+            "measure.total_atenciones": {
+              "Target": {
+                "Entity": "measure.total_atenciones"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "tabla_1"
+                },
+                "Object": {
+                  "Role": "measure.total_atenciones"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "tabla_1_have_total_atenciones"
+            }
+          ]
+        },
+        "tabla_1_has_observacione": {
+          "Binding": {
+            "ConceptualEntity": "Tabla 1"
+          },
+          "State": "Generated",
+          "Roles": {
+            "tabla_1": {
+              "Target": {
+                "Entity": "tabla_1"
+              }
+            },
+            "tabla_1.observacione": {
+              "Target": {
+                "Entity": "tabla_1.observacione"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "tabla_1"
+                },
+                "Object": {
+                  "Role": "tabla_1.observacione"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "tabla_1_have_observaciones"
+            }
+          ]
+        },
+        "tabla_1_has_fecha_resuelto": {
+          "Binding": {
+            "ConceptualEntity": "Tabla 1"
+          },
+          "State": "Generated",
+          "Roles": {
+            "tabla_1": {
+              "Target": {
+                "Entity": "tabla_1"
+              }
+            },
+            "tabla_1.fecha_resuelto": {
+              "Target": {
+                "Entity": "tabla_1.fecha_resuelto"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "tabla_1"
+                },
+                "Object": {
+                  "Role": "tabla_1.fecha_resuelto"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "tabla_1_have_fecha_resueltos"
+            }
+          ]
+        },
+        "tabla_1_has_técnico_asignado": {
+          "Binding": {
+            "ConceptualEntity": "Tabla 1"
+          },
+          "State": "Generated",
+          "Roles": {
+            "tabla_1": {
+              "Target": {
+                "Entity": "tabla_1"
+              }
+            },
+            "tabla_1.técnico_asignado": {
+              "Target": {
+                "Entity": "tabla_1.técnico_asignado"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "tabla_1"
+                },
+                "Object": {
+                  "Role": "tabla_1.técnico_asignado"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "tabla_1_have_técnico_asignados"
+            }
+          ]
+        },
+        "tabla_1_has_estado": {
+          "Binding": {
+            "ConceptualEntity": "Tabla 1"
+          },
+          "State": "Generated",
+          "Roles": {
+            "tabla_1": {
+              "Target": {
+                "Entity": "tabla_1"
+              }
+            },
+            "tabla_1.estado": {
+              "Target": {
+                "Entity": "tabla_1.estado"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "tabla_1"
+                },
+                "Object": {
+                  "Role": "tabla_1.estado"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "tabla_1_have_estado"
+            }
+          ]
+        },
+        "tabla_1_has_prioridad": {
+          "Binding": {
+            "ConceptualEntity": "Tabla 1"
+          },
+          "State": "Generated",
+          "Roles": {
+            "tabla_1": {
+              "Target": {
+                "Entity": "tabla_1"
+              }
+            },
+            "tabla_1.prioridad": {
+              "Target": {
+                "Entity": "tabla_1.prioridad"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "tabla_1"
+                },
+                "Object": {
+                  "Role": "tabla_1.prioridad"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "tabla_1_have_prioridads"
+            }
+          ]
+        },
+        "tabla_1_has_descripción_del_problema": {
+          "Binding": {
+            "ConceptualEntity": "Tabla 1"
+          },
+          "State": "Generated",
+          "Roles": {
+            "tabla_1": {
+              "Target": {
+                "Entity": "tabla_1"
+              }
+            },
+            "tabla_1.descripción_del_problema": {
+              "Target": {
+                "Entity": "tabla_1.descripción_del_problema"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "tabla_1"
+                },
+                "Object": {
+                  "Role": "tabla_1.descripción_del_problema"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "tabla_1_have_descripción_del_problemas"
+            }
+          ]
+        },
+        "tabla_1_has_área_departamento": {
+          "Binding": {
+            "ConceptualEntity": "Tabla 1"
+          },
+          "State": "Generated",
+          "Roles": {
+            "tabla_1": {
+              "Target": {
+                "Entity": "tabla_1"
+              }
+            },
+            "tabla_1.área_departamento": {
+              "Target": {
+                "Entity": "tabla_1.área_departamento"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "tabla_1"
+                },
+                "Object": {
+                  "Role": "tabla_1.área_departamento"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "tabla_1_have_área_departamentos"
+            }
+          ]
+        },
+        "tabla_1_has_solicitante": {
+          "Binding": {
+            "ConceptualEntity": "Tabla 1"
+          },
+          "State": "Generated",
+          "Roles": {
+            "tabla_1": {
+              "Target": {
+                "Entity": "tabla_1"
+              }
+            },
+            "tabla_1.solicitante": {
+              "Target": {
+                "Entity": "tabla_1.solicitante"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "tabla_1"
+                },
+                "Object": {
+                  "Role": "tabla_1.solicitante"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "tabla_1_have_solicitantes"
+            }
+          ]
+        },
+        "tabla_1_has_fecha": {
+          "Binding": {
+            "ConceptualEntity": "Tabla 1"
+          },
+          "State": "Generated",
+          "Roles": {
+            "tabla_1": {
+              "Target": {
+                "Entity": "tabla_1"
+              }
+            },
+            "tabla_1.fecha": {
+              "Target": {
+                "Entity": "tabla_1.fecha"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "tabla_1"
+                },
+                "Object": {
+                  "Role": "tabla_1.fecha"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "tabla_1_have_fechas"
+            }
+          ]
+        },
+        "tabla_1_has_item": {
+          "Binding": {
+            "ConceptualEntity": "Tabla 1"
+          },
+          "State": "Generated",
+          "Roles": {
+            "tabla_1": {
+              "Target": {
+                "Entity": "tabla_1"
+              }
+            },
+            "tabla_1.item": {
+              "Target": {
+                "Entity": "tabla_1.item"
+              }
+            }
+          },
+          "Phrasings": [
+            {
+              "Attribute": {
+                "Subject": {
+                  "Role": "tabla_1"
+                },
+                "Object": {
+                  "Role": "tabla_1.item"
+                }
+              },
+              "State": "Generated",
+              "Weight": 0.99,
+              "ID": "tabla_1_have_items"
+            }
+          ]
+        }
+      }
+    },
+    "contentType": "json"
+  }
+}

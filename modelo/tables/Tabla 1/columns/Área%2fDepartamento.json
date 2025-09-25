@@ -1,0 +1,13 @@
+{
+  "name": "Área/Departamento",
+  "dataType": "string",
+  "sourceColumn": "Área/Departamento",
+  "lineageTag": "c7bf2fdc-ad4c-41a2-ae66-323c7722a8c2",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

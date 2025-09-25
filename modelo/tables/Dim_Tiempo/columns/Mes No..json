@@ -1,0 +1,17 @@
+{
+  "type": "calculatedTableColumn",
+  "name": "Mes No.",
+  "dataType": "int64",
+  "isNameInferred": true,
+  "isDataTypeInferred": true,
+  "sourceColumn": "[Mes No.]",
+  "formatString": "0",
+  "lineageTag": "836edc2e-a3e6-49f4-859d-aaeb701aa1bc",
+  "summarizeBy": "sum",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Prioridad",
+  "dataType": "string",
+  "sourceColumn": "Prioridad",
+  "lineageTag": "7a588d16-c59f-408d-9af3-b3698ae063bb",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

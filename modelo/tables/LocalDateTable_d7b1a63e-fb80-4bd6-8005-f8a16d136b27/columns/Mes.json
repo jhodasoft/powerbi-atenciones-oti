@@ -1,0 +1,21 @@
+{
+  "type": "calculated",
+  "name": "Mes",
+  "dataType": "string",
+  "isHidden": true,
+  "expression": "FORMAT([Date], \"MMMM\")",
+  "sortByColumn": "NroMes",
+  "lineageTag": "948e2417-c43f-4c8e-9f10-f8a5a3607808",
+  "dataCategory": "Months",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "User"
+    },
+    {
+      "name": "TemplateId",
+      "value": "Month"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "calculatedTableColumn",
+  "name": "Nombre Mes",
+  "dataType": "string",
+  "isNameInferred": true,
+  "isDataTypeInferred": true,
+  "sourceColumn": "[Nombre Mes]",
+  "sortByColumn": "Mes No.",
+  "lineageTag": "59659b3c-6c1d-4aaa-ae59-982d85ad096d",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

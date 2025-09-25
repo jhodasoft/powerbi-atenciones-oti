@@ -1,0 +1,13 @@
+{
+  "name": "Solicitante",
+  "dataType": "string",
+  "sourceColumn": "Solicitante",
+  "lineageTag": "c3b0a969-c2a2-4ea7-b076-e13d375acf23",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

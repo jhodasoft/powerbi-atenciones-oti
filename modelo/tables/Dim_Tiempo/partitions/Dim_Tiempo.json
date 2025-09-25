@@ -1,0 +1,30 @@
+{
+  "name": "Dim_Tiempo",
+  "mode": "import",
+  "source": {
+    "type": "calculated",
+    "expression": [
+      "",
+      "VAR MinFecha = MIN('Tabla 1'[Fecha])",
+      "VAR MaxFecha = MAX('Tabla 1'[Fecha])",
+      "RETURN",
+      "ADDCOLUMNS(",
+      "    CALENDAR(MinFecha, MaxFecha),",
+      "    \"Dia Semana\", WEEKDAY([Date]),",
+      "    \"Dia\", FORMAT(WEEKDAY([Date]), \"dddd\"),",
+      "    //\"Nombre Mes\"; UPPER(LEFT(FORMAT([Date]; \"MMMM\"; \"es-ES\"); 1)) & LOWER(MID(FORMAT([Date]; \"MMMM\"; \"es-ES\"); 2; LEN(FORMAT([Date]; \"MMMM\"; \"es-ES\"))));",
+      "    \"Nombre Mes\", UPPER(LEFT(FORMAT([Date], \"MMMM\", \"es-ES\"), 1)) & UPPER(MID(FORMAT([Date], \"MMMM\", \"es-ES\"), 2, LEN(FORMAT([Date], \"MMMM\", \"es-ES\")))),//cambiar UPPER por LOWER para \"Enero\". primera letra mayúscula del nombre de mes",
+      "    \"Nombre Mes 3 Letras\", UPPER(FORMAT([Date], \"MMM\", \"es-ES\")),",
+      "    \"Mes No.\", MONTH([Date]),",
+      "    \"Trimestre\", ",
+      "        SWITCH(",
+      "            TRUE(),",
+      "            MONTH([Date]) IN {1, 2, 3}, \"Trim 1\",",
+      "            MONTH([Date]) IN {4, 5, 6}, \"Trim 2\",",
+      "            MONTH([Date]) IN {7, 8, 9}, \"Trim 3\",",
+      "            MONTH([Date]) IN {10, 11, 12}, \"Trim 4\"",
+      "        )",
+      ")"
+    ]
+  }
+}

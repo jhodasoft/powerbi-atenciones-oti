@@ -1,0 +1,8 @@
+{
+  "name": "84a730ad-fda9-478a-a20d-f40a9c52b02f",
+  "fromTable": "Dim_Tiempo",
+  "fromColumn": "Date",
+  "toTable": "LocalDateTable_d7b1a63e-fb80-4bd6-8005-f8a16d136b27",
+  "toColumn": "Date",
+  "joinOnDateBehavior": "datePartOnly"
+}

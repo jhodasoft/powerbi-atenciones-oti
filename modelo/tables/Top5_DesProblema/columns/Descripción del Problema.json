@@ -1,0 +1,16 @@
+{
+  "type": "calculatedTableColumn",
+  "name": "Descripción del Problema",
+  "dataType": "string",
+  "isNameInferred": true,
+  "isDataTypeInferred": true,
+  "sourceColumn": "Tabla 1[Descripción del Problema]",
+  "lineageTag": "8a1ac7f2-1c77-4ba0-8c45-1757dc2d9409",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

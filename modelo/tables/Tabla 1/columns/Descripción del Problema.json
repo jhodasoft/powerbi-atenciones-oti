@@ -1,0 +1,13 @@
+{
+  "name": "Descripción del Problema",
+  "dataType": "string",
+  "sourceColumn": "Descripción del Problema",
+  "lineageTag": "9dc3c969-e9fd-45b3-b381-b90e8bf48678",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

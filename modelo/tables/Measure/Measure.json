@@ -1,0 +1,10 @@
+{
+  "name": "Measure",
+  "lineageTag": "4539f06b-e11a-47cb-9522-6fc71ffa4ba6",
+  "annotations": [
+    {
+      "name": "PBI_ResultType",
+      "value": "Table"
+    }
+  ]
+}

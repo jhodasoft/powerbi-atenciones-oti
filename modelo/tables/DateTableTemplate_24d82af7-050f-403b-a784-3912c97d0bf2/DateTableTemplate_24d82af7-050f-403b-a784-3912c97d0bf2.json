@@ -1,0 +1,16 @@
+{
+  "name": "DateTableTemplate_24d82af7-050f-403b-a784-3912c97d0bf2",
+  "isHidden": true,
+  "isPrivate": true,
+  "lineageTag": "75b1143b-535e-41f2-9fda-63443c7ed4a2",
+  "annotations": [
+    {
+      "name": "__PBI_TemplateDateTable",
+      "value": "true"
+    },
+    {
+      "name": "DefaultItem",
+      "value": "DateHierarchy"
+    }
+  ]
+}

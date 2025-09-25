@@ -1,0 +1,7 @@
+{
+  "name": "e38a3951-4934-6897-60a5-f90af5b827f9",
+  "fromTable": "Tabla 1",
+  "fromColumn": "Fecha",
+  "toTable": "Dim_Tiempo",
+  "toColumn": "Date"
+}

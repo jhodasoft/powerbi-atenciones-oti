@@ -1,0 +1,13 @@
+{
+  "name": "Técnico Asignado",
+  "dataType": "string",
+  "sourceColumn": "Técnico Asignado",
+  "lineageTag": "b5bd5c3a-4e6c-4bd3-ba55-24502637493f",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

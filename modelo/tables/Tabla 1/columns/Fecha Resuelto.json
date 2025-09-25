@@ -1,0 +1,13 @@
+{
+  "name": "Fecha Resuelto",
+  "dataType": "string",
+  "sourceColumn": "Fecha Resuelto",
+  "lineageTag": "a5fb6978-aa95-497f-a1cf-d145dccae2cf",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

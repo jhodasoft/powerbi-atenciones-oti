@@ -1,0 +1,20 @@
+{
+  "type": "calculated",
+  "name": "NroTrimestre",
+  "dataType": "int64",
+  "isHidden": true,
+  "expression": "INT(([NroMes] + 2) / 3)",
+  "lineageTag": "e942fec9-2475-4f6e-9a50-95d6259d72ed",
+  "dataCategory": "QuarterOfYear",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "User"
+    },
+    {
+      "name": "TemplateId",
+      "value": "QuarterNumber"
+    }
+  ]
+}

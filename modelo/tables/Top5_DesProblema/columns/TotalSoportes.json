@@ -1,0 +1,17 @@
+{
+  "type": "calculatedTableColumn",
+  "name": "TotalSoportes",
+  "dataType": "int64",
+  "isNameInferred": true,
+  "isDataTypeInferred": true,
+  "sourceColumn": "[TotalSoportes]",
+  "formatString": "0",
+  "lineageTag": "246036dd-1349-438b-9f1d-706ee0f5316e",
+  "summarizeBy": "sum",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

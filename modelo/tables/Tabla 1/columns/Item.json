@@ -1,0 +1,14 @@
+{
+  "name": "Item",
+  "dataType": "int64",
+  "sourceColumn": "Item",
+  "formatString": "0",
+  "lineageTag": "eb005fdb-9f96-441a-af2a-53eaeaf946e5",
+  "summarizeBy": "sum",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

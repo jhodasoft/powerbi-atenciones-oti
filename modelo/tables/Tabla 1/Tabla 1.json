@@ -1,0 +1,14 @@
+{
+  "name": "Tabla 1",
+  "lineageTag": "ff0f6249-4e78-4600-9a64-aaf6d76877c5",
+  "annotations": [
+    {
+      "name": "PBI_NavigationStepName",
+      "value": "Navegación"
+    },
+    {
+      "name": "PBI_ResultType",
+      "value": "Table"
+    }
+  ]
+}

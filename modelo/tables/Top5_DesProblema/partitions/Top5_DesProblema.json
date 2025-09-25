@@ -1,0 +1,17 @@
+{
+  "name": "Top5_DesProblema",
+  "mode": "import",
+  "source": {
+    "type": "calculated",
+    "expression": [
+      "",
+      "TOPN(",
+      "   5, ",
+      "   SUMMARIZE('Tabla 1', 'Tabla 1'[Descripción del Problema], \"TotalSoportes\", [Total Atenciones]),",
+      "   [Total Atenciones],",
+      "   DESC",
+      ")",
+      ""
+    ]
+  }
+}

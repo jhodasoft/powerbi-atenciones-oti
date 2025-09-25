@@ -1,0 +1,13 @@
+{
+  "name": "Estado",
+  "dataType": "string",
+  "sourceColumn": "Estado",
+  "lineageTag": "0f785844-b2a4-4c11-acb0-a9ac17915707",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

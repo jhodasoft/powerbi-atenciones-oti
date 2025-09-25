@@ -1,0 +1,20 @@
+{
+  "name": "Tabla 1",
+  "mode": "import",
+  "source": {
+    "type": "m",
+    "expression": [
+      "let",
+      "    Origen = Web.BrowserContents(\"https://docs.google.com/spreadsheets/d/e/2PACX-1vQTltrJXIED4KgpMsuOH-y-CPUvwLXb9qtZmJVwuJK17xKMsoS8uDYdZKbbF5qC8A/pubhtml\"),",
+      "    #\"Tabla extraída a partir de HTML\" = Html.Table(Origen, {{\"Column1\", \"DIV:nth-child(1) > DIV.ritz.grid-container > TABLE.waffle > * > TR > :nth-child(1)\"}, {\"Column2\", \"DIV:nth-child(1) > DIV.ritz.grid-container > TABLE.waffle > * > TR > :nth-child(2)\"}, {\"Column3\", \"DIV:nth-child(1) > DIV.ritz.grid-container > TABLE.waffle > * > TR > :nth-child(3)\"}, {\"Column4\", \"DIV:nth-child(1) > DIV.ritz.grid-container > TABLE.waffle > * > TR > :nth-child(4)\"}, {\"Column5\", \"DIV:nth-child(1) > DIV.ritz.grid-container > TABLE.waffle > * > TR > :nth-child(5)\"}, {\"Column6\", \"DIV:nth-child(1) > DIV.ritz.grid-container > TABLE.waffle > * > TR > :nth-child(6)\"}, {\"Column7\", \"DIV:nth-child(1) > DIV.ritz.grid-container > TABLE.waffle > * > TR > :nth-child(7)\"}, {\"Column8\", \"DIV:nth-child(1) > DIV.ritz.grid-container > TABLE.waffle > * > TR > :nth-child(8)\"}, {\"Column9\", \"DIV:nth-child(1) > DIV.ritz.grid-container > TABLE.waffle > * > TR > :nth-child(9)\"}, {\"Column10\", \"DIV:nth-child(1) > DIV.ritz.grid-container > TABLE.waffle > * > TR > :nth-child(10)\"}}, [RowSelector=\"DIV:nth-child(1) > DIV.ritz.grid-container > TABLE.waffle > * > TR\"]),",
+      "    #\"Tipo cambiado\" = Table.TransformColumnTypes(#\"Tabla extraída a partir de HTML\",{{\"Column1\", Int64.Type}, {\"Column2\", type text}, {\"Column3\", type text}, {\"Column4\", type text}, {\"Column5\", type text}, {\"Column6\", type text}, {\"Column7\", type text}, {\"Column8\", type text}, {\"Column9\", type text}, {\"Column10\", type text}}),",
+      "    #\"Filas superiores quitadas\" = Table.Skip(#\"Tipo cambiado\",1),",
+      "    #\"Encabezados promovidos\" = Table.PromoteHeaders(#\"Filas superiores quitadas\", [PromoteAllScalars=true]),",
+      "    #\"Tipo cambiado1\" = Table.TransformColumnTypes(#\"Encabezados promovidos\",{{\"1\", Int64.Type}, {\"Fecha\", type date}, {\"Solicitante\", type text}, {\"Área/Departamento\", type text}, {\"Descripción del Problema\", type text}, {\"Prioridad\", type text}, {\"Estado\", type text}, {\"Técnico Asignado\", type text}, {\"Fecha Resuelto\", type text}, {\"Observaciones\", type text}}),",
+      "    #\"Columnas con nombre cambiado\" = Table.RenameColumns(#\"Tipo cambiado1\",{{\"1\", \"Item\"}}),",
+      "    #\"Filas filtradas\" = Table.SelectRows(#\"Columnas con nombre cambiado\", each [Fecha] <> null and [Fecha] <> \"\")",
+      "in",
+      "    #\"Filas filtradas\""
+    ]
+  }
+}

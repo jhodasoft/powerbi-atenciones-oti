@@ -1,0 +1,29 @@
+{
+  "type": "calculated",
+  "name": "EsUltimaSemanaLaboral",
+  "dataType": "int64",
+  "isDataTypeInferred": true,
+  "expression": [
+    "",
+    "VAR FechaHoy = TODAY()",
+    "VAR UltimoLunes = FechaHoy - WEEKDAY(FechaHoy, 2) + 1",
+    "VAR UltimoViernes = UltimoLunes + 4",
+    "RETURN",
+    "IF(",
+    "    Dim_Tiempo[Date] >= UltimoLunes &&",
+    "    Dim_Tiempo[Date] <= UltimoViernes &&",
+    "    WEEKDAY(Dim_Tiempo[Date], 2) <= 5,",
+    "    1,",
+    "    0",
+    ")"
+  ],
+  "formatString": "0",
+  "lineageTag": "87c23e27-8923-4359-9539-15d1641b6f10",
+  "summarizeBy": "sum",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}

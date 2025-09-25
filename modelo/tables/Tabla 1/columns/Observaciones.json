@@ -1,0 +1,13 @@
+{
+  "name": "Observaciones",
+  "dataType": "string",
+  "sourceColumn": "Observaciones",
+  "lineageTag": "4920f5fc-f52f-4ef8-a394-6e02bbb63326",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "Automatic"
+    }
+  ]
+}
